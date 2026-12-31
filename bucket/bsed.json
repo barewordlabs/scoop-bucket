@@ -1,16 +1,16 @@
 {
-  "version": "1.1.0",
-  "description": "Binary search, extraction, diffing, and safe patching across 7 mainstream ISAs",
+  "version": "1.3.1",
+  "description": "Binary search, extraction, diffing, and safe patching across 8 mainstream ISAs",
   "homepage": "https://github.com/barewordlabs/bsed",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/barewordlabs/bsed/releases/download/v1.1.0/bsed-1.1.0-x86_64-pc-windows-msvc.zip",
-      "hash": "9ebc1b9a34e8ce2e5049328594e672b30536103a2303fb4059420774e06a81f8"
+      "url": "https://github.com/barewordlabs/bsed/releases/download/v1.3.1/bsed-1.3.1-x86_64-pc-windows-msvc.zip",
+      "hash": "b1e71349645018ac631b36808f9eb96ff24cff1fefd02d59a0ffb9942fb665af"
     },
     "arm64": {
-      "url": "https://github.com/barewordlabs/bsed/releases/download/v1.1.0/bsed-1.1.0-aarch64-pc-windows-msvc.zip",
-      "hash": "b1d6cefd82855a27bc1c20c5e6064c796535f92c24a36fcef44045dd99e0bcab"
+      "url": "https://github.com/barewordlabs/bsed/releases/download/v1.3.1/bsed-1.3.1-aarch64-pc-windows-msvc.zip",
+      "hash": "192464fab0264f20f796f6b0b8135c8e323ecf5073862bb0f64d2535fd0fb6eb"
     }
   },
   "bin": "bsed.exe",
